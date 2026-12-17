@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Grounded — ask your documents</title>
+    <meta name="description" content="Upload documents and ask questions. Every answer cites the passage it came from." />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="library">
+        <header>
+          <h1>Grounded</h1>
+          <p class="sub">Ask your own documents. Every answer shows the passage it came from.</p>
+        </header>
+
+        <label class="drop" id="drop">
+          <input type="file" id="file" accept=".pdf,.txt,.md,.markdown,.csv" multiple hidden />
+          <span class="drop-title">Add documents</span>
+          <span class="drop-hint">PDF, text or markdown. Up to 5 files.</span>
+        </label>
+
+        <ul class="docs" id="docs"></ul>
+        <p class="empty" id="empty">Nothing uploaded yet.</p>
+
+        <footer class="meta">
+          <span id="engine">engine: checking…</span>
+          <button id="reset" class="link" type="button">New session</button>
+        </footer>
+      </aside>
+
+      <main class="chat">
+        <div class="messages" id="messages">
+          <div class="msg bot">
+            <p>Upload a document, then ask me something about it. I answer only from what you gave me, and I show which passage I used.</p>
+          </div>
+        </div>
+
+        <form class="composer" id="composer">
+          <input id="question" placeholder="Ask a question about your documents…" autocomplete="off" />
+          <button type="submit" id="send">Ask</button>
+        </form>
+      </main>
+    </div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
