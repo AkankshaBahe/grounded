@@ -4,6 +4,8 @@ Upload your own documents and ask questions about them. Every answer cites the p
 
 **Live demo:** https://grounded-d7yu.onrender.com
 
+**First load:** free hosting sleeps after a quiet spell, so the first visit can take up to a minute. After that it is quick.
+
 ![Asking a question about an uploaded handbook](docs/images/chat.png)
 
 ## What it does
@@ -76,7 +78,7 @@ Environment: `OPENAI_API_KEY` (optional), `LLM_MODEL`, `LLM_BASE_URL`, `LLM_TIME
 
 ## Deployment
 
-`Dockerfile` runs uvicorn on `$PORT`. The live demo is a free container instance, which sleeps when idle and takes a few seconds to wake.
+`Dockerfile` runs uvicorn on `$PORT`. The live demo is a free container instance, which sleeps when idle: the first request can take up to a minute to wake, then it is quick.
 
 ## What I would add next
 
