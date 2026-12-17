@@ -2,7 +2,7 @@
 
 Upload your own documents and ask questions about them. Every answer cites the passage it came from.
 
-**Live demo:** GROUNDED_URL_PLACEHOLDER
+**Live demo:** https://grounded-d7yu.onrender.com
 
 ![Asking a question about an uploaded handbook](docs/images/chat.png)
 
